@@ -229,7 +229,7 @@ function Hero({ onOpenProject }: { onOpenProject: (id: string) => void }) {
           </motion.div>
         </div>
 
-        {/* Spider-Verse Editorial Panel: Interactive Research & Benchmark Inspector */}
+        {/* Editorial Panel: Interactive Research & Benchmark Inspector */}
         <motion.div
           className="inspector"
           initial={{ opacity: 0, y: 20 }}
